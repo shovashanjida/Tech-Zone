@@ -108,9 +108,9 @@ Using the Software Carbon Intensity model, the app is estimated at **146 gCO₂e
 
 ## Team (Group 06)
 
-- Shanjida Islam Shova
-- Susmita Rani Mohonto
-- Sirazam Munira Faiza
+- Shanjida Islam Shova ([@shovashanjida](https://github.com/shovashanjida))
+- Susmita Rani Mohonto ([@FaizaSec](https://github.com/FaizaSec))
+- Sirazam Munira Faiza ([@SusmitaRaniMohontho](https://github.com/SusmitaRaniMohontho))
 
 Developed for CSE 2100: Software Development II Lab, Department of CSE, Ahsanullah University of Science and Technology, under the supervision of Md. Fahim Ahmed.
 
